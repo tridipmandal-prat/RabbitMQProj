@@ -1,0 +1,25 @@
+{
+  "name": "rabbitmqproj",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tridipmandal-prat/RabbitMQProj.git"
+  },
+  "author": "tridip",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tridipmandal-prat/RabbitMQProj/issues"
+  },
+  "homepage": "https://github.com/tridipmandal-prat/RabbitMQProj#readme",
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  }
+}
